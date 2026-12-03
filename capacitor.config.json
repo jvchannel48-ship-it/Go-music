@@ -1,0 +1,8 @@
+{
+  "appId": "com.jvchannel.gomusic",
+  "appName": "GO Music",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
